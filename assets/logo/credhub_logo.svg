@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="brand" x1="40" y1="40" x2="280" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="0.55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="text" x1="340" y1="80" x2="1120" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C7D2FE"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon mark -->
+  <rect x="24" y="24" width="272" height="272" rx="64" fill="url(#brand)"/>
+  <circle cx="160" cy="160" r="88" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="6"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round">
+    <line x1="160" y1="160" x2="160" y2="92"/>
+    <line x1="160" y1="160" x2="218" y2="194"/>
+    <line x1="160" y1="160" x2="102" y2="194"/>
+  </g>
+  <circle cx="160" cy="84" r="14" fill="#FFFFFF"/>
+  <circle cx="226" cy="198" r="14" fill="#FFFFFF"/>
+  <circle cx="94" cy="198" r="14" fill="#FFFFFF"/>
+  <circle cx="160" cy="160" r="20" fill="#FFFFFF" fill-opacity="0.95"/>
+  <g transform="translate(160 160)">
+    <circle cx="0" cy="-4" r="22" fill="none" stroke="#6366F1" stroke-width="9"/>
+    <rect x="-7" y="14" width="14" height="38" rx="7" fill="#6366F1"/>
+    <rect x="7" y="32" width="16" height="8" rx="4" fill="#6366F1"/>
+    <rect x="7" y="44" width="13" height="8" rx="4" fill="#6366F1"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="340" y="205" fill="url(#text)" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="132" font-weight="800" letter-spacing="-2">
+    CredHub
+  </text>
+  <text x="345" y="255" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="28" font-weight="500" letter-spacing="0.5">
+    Vos accès centralisés
+  </text>
+</svg>
